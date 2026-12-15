@@ -31,7 +31,7 @@
     "categories": ["AI", "Web apps"],
     "stack": ["FastAPI", "React", "LLM APIs", "TheMealDB"],
     "team": "Group of 5",
-    "dates": "Nov 2026",
+    "dates": "Sep to Dec 2026",
     "role": "Full-Stack Developer",
     "summary": "An AI agent that turns a photo of a grocery receipt into a live pantry with estimated best-before dates, then plans meals that use food before it spoils. It runs as a web app with notifications and is deployed on Railway.",
     "bullets": [
