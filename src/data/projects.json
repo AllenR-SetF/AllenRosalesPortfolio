@@ -1,0 +1,237 @@
+[
+  {
+    "slug": "hiips360",
+    "name": "WorkSafeBC HIIPS360",
+    "year": 2026,
+    "categories": ["Web apps"],
+    "stack": ["React", "Node.js", "Express", "Gemini"],
+    "team": "Group (WorkSafeBC client)",
+    "dates": "Sep to Dec 2026",
+    "role": "Front-End Developer",
+    "summary": "A prototype for WorkSafeBC that digitizes inspection guidance sheets so officers get suggestions on site while keeping full control of their report. Officers log hazards with photos and notes, get AI suggestions, and export their findings as a PDF.",
+    "bullets": [
+      "Built the React hazard workflow (hazard list, add, detail and guidance pages with shared context) that lets officers log, review and clear hazards during a site visit.",
+      "Connected the photo-and-prompt flow to a Gemini-powered AI suggestion endpoint on the Node and Express server, with size limits on documents and prompts and middleware that blocks signed-out users.",
+      "Redesigned the landing, login, jobs, planning, home, hazard and summary pages on a shared CSS design-token system for a consistent, branded interface.",
+      "Added a PDF export of officer findings and a save confirmation, and limited deletion to hazards the officer logged themselves.",
+      "Fixed color-contrast and tap-target failures found in testing so the app stays usable on phones in the field."
+    ],
+    "links": [
+      { "label": "Live demo", "url": "" },
+      { "label": "Video", "url": "" },
+      { "label": "GitHub", "url": "https://github.com/anthonyherradura/comp_4800_g09_worksafebc_HIIPS360" }
+    ],
+    "video": "",
+    "screenshots": []
+  },
+  {
+    "slug": "pantrypilot",
+    "name": "PantryPilot",
+    "year": 2026,
+    "categories": ["AI", "Web apps"],
+    "stack": ["FastAPI", "React", "LLM APIs", "TheMealDB"],
+    "team": "Group of 5",
+    "dates": "Nov 2026",
+    "role": "Full-Stack Developer",
+    "summary": "An AI agent that turns a photo of a grocery receipt into a live pantry with estimated best-before dates, then plans meals that use food before it spoils. It runs as a web app with notifications and is deployed on Railway.",
+    "bullets": [
+      "Built the AI meal planner that turns pantry contents into a meal plan, searching TheMealDB for every item expiring within two days and ranking recipes with a weighted score so food that spoils first is cooked first.",
+      "Made LLM output dependable by using each provider's JSON mode, repairing malformed replies, and returning a clear error when no LLM provider is reachable.",
+      "Enforced allergy and diet rules in code so unsafe meals and grocery items are removed before users see them, and counted only pantry food still within its best-before date on each meal's day.",
+      "Built the React meal screens: a swipe deck of suggestions, recipe detail pages, alternative meals, a grocery list grouped by meal, and a \"finished cooking\" flow that deducts used ingredients from the pantry.",
+      "Wrote automated tests for the backend planner, agents and services and for front-end components."
+    ],
+    "links": [
+      { "label": "Live demo", "url": "" },
+      { "label": "Video", "url": "" },
+      { "label": "GitHub", "url": "https://github.com/snoopryees/pantry-pilot-4989" }
+    ],
+    "video": "",
+    "screenshots": []
+  },
+  {
+    "slug": "toxicity-checker",
+    "name": "Toxicity Checker",
+    "year": 2026,
+    "categories": ["AI", "APIs"],
+    "stack": ["Express", "FastAPI", "toxic-bert", "WebSocket"],
+    "team": "Group",
+    "dates": "Nov 2026",
+    "role": "Full-Stack Developer",
+    "summary": "A chat moderation API that scores messages and usernames for toxicity, masks clear violations and sends unclear cases to a human review queue, where a moderator makes the final call. The team later moved storage to MySQL and added a context model that uses chat history.",
+    "bullets": [
+      "Built the initial prototype: an Express API with cookie-based login, player, moderator and admin roles, and a review queue where moderators uphold or overturn AI decisions.",
+      "Created the moderation pipeline that scores messages and usernames, masks clear violations, sends unclear cases to human review, and falls back to review with a warning when the inference service is down.",
+      "Wrote the toxic-bert inference service in FastAPI, a keyword mock for local development, and a plain HTML and JavaScript client with player, admin and chat pages.",
+      "Added a four-player moderated chat room over WebSocket where every message passes through the same moderation pipeline, with chat history and seat takeover on rejoin."
+    ],
+    "links": [
+      { "label": "Try it", "url": "" },
+      { "label": "Video", "url": "" },
+      { "label": "GitHub", "url": "https://github.com/anthonyherradura/ea_moderation_isa_project" }
+    ],
+    "video": "",
+    "screenshots": []
+  },
+  {
+    "slug": "abalone-agent",
+    "name": "Abalone Agent",
+    "year": 2026,
+    "categories": ["AI", "Games"],
+    "stack": ["Python", "Alpha-Beta", "Zobrist"],
+    "team": "Group",
+    "dates": "Jan to May 2026",
+    "role": "Python AI Developer",
+    "summary": "A team project to build Abalone game-playing agents with a web interface and tournament tooling. The team's agent uses minimax search with tuned, phase-based heuristics, and my agent served as a benchmark opponent in the arena.",
+    "bullets": [
+      "Engineered an intelligent Abalone board game agent using Python, featuring iterative deepening Alpha-Beta pruning with Principal Variation Search and Null-Move Pruning.",
+      "Implemented a move generator on axial hex coordinates that validates inline, broadside and Sumito moves.",
+      "Developed a dynamic phase-dependent heuristic evaluation function using static lookup tables (Zobrist hashing) and dynamic weighting across game phases.",
+      "Designed a heuristic evaluation performance by utilizing Transposition Table, Killer Move heuristics, History Tables to minimize search space overhead.",
+      "Built the board input reader and the state-space generator that writes every legal next move and resulting board."
+    ],
+    "links": [
+      { "label": "Play", "url": "" },
+      { "label": "Video", "url": "" },
+      { "label": "GitHub", "url": "https://github.com/nick4plus4/Abalone_AI_Project" }
+    ],
+    "video": "",
+    "screenshots": []
+  },
+  {
+    "slug": "claim-predictor",
+    "name": "Claim Predictor",
+    "year": 2026,
+    "categories": ["AI"],
+    "stack": ["scikit-learn", "Lasso", "SVM", "pandas"],
+    "team": "Group",
+    "dates": "Nov 2026",
+    "role": "ML Developer (data pipeline and baseline models)",
+    "summary": "A two-part machine learning model that predicts insurance claim payouts: one model estimates who will claim and another estimates how much. It uses leakage-safe preprocessing and repeated cross-validation, and the team's best model blends SVMs with XGBoost and LightGBM.",
+    "bullets": [
+      "Built the data ingestion and first preprocessing stages that the team's models reuse.",
+      "Created the linear regression baseline used to benchmark later models.",
+      "Implemented duplicate-customer handling for classification and Lasso regression for claim amounts.",
+      "Combined a calibrated SVM with Lasso into a two-part model (who claims, then how much) and added metric reporting."
+    ],
+    "results": "Results: to be added after testing",
+    "links": [
+      { "label": "Video", "url": "" },
+      { "label": "GitHub", "url": "https://github.com/JoNoToPo/MachineLearningProject4983" }
+    ],
+    "video": "",
+    "screenshots": []
+  },
+  {
+    "slug": "comparify",
+    "name": "Comparify",
+    "year": 2025,
+    "categories": ["Web apps", "Extensions"],
+    "stack": ["React", "Remix", "Tailwind"],
+    "team": "Group, Scrum",
+    "dates": "Apr to May 2025",
+    "role": "App Developer",
+    "summary": "A Shopify app that lets merchants add interactive product comparison tables to their storefronts, so shoppers can compare specs and prices side by side.",
+    "bullets": [
+      "Built a Shopify app extension that lets merchants add interactive product comparison tables to their storefronts.",
+      "Built a comparison UI with React, Remix and Tailwind CSS that supports custom layouts and product-specific specs.",
+      "Integrated Shopify product metafields and metaobjects to dynamically retrieve and display product specifications and highlighted features.",
+      "Collaborated in a Scrum environment through daily check-ins, sprint planning, and iterative development."
+    ],
+    "links": [
+      { "label": "Live demo", "url": "" },
+      { "label": "Video", "url": "" },
+      { "label": "GitHub", "url": "https://github.com/andacg1/Comparify" }
+    ],
+    "video": "",
+    "screenshots": []
+  },
+  {
+    "slug": "community-cart",
+    "name": "Community Cart",
+    "year": 2025,
+    "categories": ["Web apps"],
+    "stack": ["JavaScript", "Firebase", "HTML", "CSS"],
+    "team": "Group",
+    "dates": "Jan to Apr 2025",
+    "role": "Front-End Developer",
+    "summary": "A mobile-first web app where people post and join shopping trips to split bulk purchases and track their spending.",
+    "bullets": [
+      "Built the login page and the group, trip and spending pages in HTML, CSS and JavaScript, backed by Firebase.",
+      "Wrote the group and trip logic: group cards, trip details with members, location and time, and a leave-group button.",
+      "Fixed Firebase integration issues and adjusted layouts for phone screens in a mobile-first design."
+    ],
+    "links": [
+      { "label": "Live demo", "url": "https://communitycart.netlify.app/" },
+      { "label": "GitHub", "url": "https://github.com/bc2509/1800_202510_DTC14" }
+    ],
+    "video": "",
+    "screenshots": []
+  },
+  {
+    "slug": "picpa",
+    "name": "PICPA",
+    "year": 2026,
+    "categories": ["Websites"],
+    "stack": ["Next.js", "React", "Supabase"],
+    "team": "Solo, volunteer",
+    "dates": "June 2026 to present",
+    "role": "Web Developer (volunteer)",
+    "summary": "A redesign of the Philippine Institute of Certified Public Accountants website with clearer navigation, membership information, news and a member portal.",
+    "bullets": [
+      "Redesigning PICPA's official website in React, CSS and JavaScript, modernizing the layout and navigation.",
+      "Gathered requirements from stakeholders and turned their feedback into design changes that matched the organization's priorities.",
+      "Built the about, board of directors, history, membership, application process, news calendar, FAQ, resources, login and member portal pages with Supabase."
+    ],
+    "links": [
+      { "label": "Live site", "url": "" },
+      { "label": "GitHub", "url": "https://github.com/AllenR-SetF/PICPA-PROJECT" }
+    ],
+    "video": "",
+    "screenshots": []
+  },
+  {
+    "slug": "spells",
+    "name": "Spells",
+    "year": 2025,
+    "categories": ["Games"],
+    "stack": ["Java", "JavaFX", "Gradle"],
+    "team": "Solo",
+    "dates": "Sep to Dec 2025",
+    "role": "Solo developer",
+    "summary": "A 2D turn-based wizard game where the player casts elemental spells to defeat the Grand Wizard.",
+    "bullets": [
+      "Designed and built a turn-based wizard battle in JavaFX where the player casts ball, beam, wall and heal spells against an elemental boss.",
+      "Modeled spells, elements and entities with an object-oriented class hierarchy and added collision detection for spell hits.",
+      "Implemented turn-based combat, damage and healing logic, a name prompt and a JSON-backed leaderboard.",
+      "Resolved Checkstyle warnings and documented the design with a UML diagram."
+    ],
+    "links": [
+      { "label": "Video", "url": "" },
+      { "label": "GitHub", "url": "https://github.com/AllenR-SetF/COMP-2522-202530-Term-Project-A3145" }
+    ],
+    "video": "",
+    "screenshots": []
+  },
+  {
+    "slug": "python-game",
+    "name": "Python Game",
+    "year": 2025,
+    "categories": ["Games"],
+    "stack": ["Python", "unittest"],
+    "team": "Solo",
+    "dates": "Mar to Apr 2025",
+    "role": "Solo developer",
+    "summary": "A text adventure with a map, random encounters, leveling and a final boss, built in Python with unit tests.",
+    "bullets": [
+      "Built a text adventure with player stats, random encounters, leveling and a final boss, split into small functions across separate modules.",
+      "Used tuples, dictionaries and exception handling deliberately to keep game state safe and the program from crashing.",
+      "Wrote unit tests for each module."
+    ],
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/AllenR-SetF/COMP-1510-202510-Term-Project" }
+    ],
+    "video": "",
+    "screenshots": []
+  }
+]
